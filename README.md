@@ -4,4 +4,4 @@ Using the color scheme from other apps, I adapted a user-style.css for use with 
 
 ![Main GitHub look](./img/gh-profile.png "Main GitHub look")
 
-![Code highlighting](./img/gh-profile.png "Code highlighting")
+![Code highlighting](./img/code.png "Code highlighting")
